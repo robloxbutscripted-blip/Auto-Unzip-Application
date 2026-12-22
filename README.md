@@ -23,6 +23,7 @@ Open the x64 Native Tools Command Prompt for VS and run:
 5. Click the green **Publish release** button.
 
 <FollowUp>
+  
 Once you finish uploading and publishing, let me know if you want to test the **Update button** inside `AutoUnzipper.exe` or need help formatting your **Discord release post** with the new GitHub link!
 </FollowUp>
 Try without personalization
