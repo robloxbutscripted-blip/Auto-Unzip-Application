@@ -12,6 +12,7 @@ Lightweight Windows background utility written in pure Win32 C++ that watches yo
 Open the x64 Native Tools Command Prompt for VS and run:
 
 ```cmd rc /nologo app.rc cl /O1 /GS- /EHsc /MT AutoUnzipper.cpp app.res kernel32.lib user32.lib gdi32.lib advapi32.lib shell32.lib ole32.lib dwmapi.lib winhttp.lib /Fe:AutoUnzipper.exe /link /SUBSYSTEM:WINDOWS ```
+
 ---
 
 ### Step 4: Publish `AutoUnzipper.exe` as a Release
